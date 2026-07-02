@@ -14,7 +14,7 @@
     "workbench.settings.applyToAllProfiles": [
         "editor.fontFamily"
     ],
-    "editor.fontSize": 13,
+    "editor.fontSize": 14,
     "editor.lineNumbers": "relative",
     "editor.hover.enabled": false,
     "workbench.preferredLightColorTheme": "Gruvbox Dark Medium",
@@ -23,5 +23,6 @@
     },
     "vscode-neovim.statusLineItems": [
         "mode"
-    ]
+    ],
+    "editor.inlayHints.enabled": "off"
 }

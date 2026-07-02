@@ -28,10 +28,6 @@ return {
     window_close_confirmation = "NeverPrompt",
 
     keys = {
-        { key = "Home", mods = "CTRL", action = act.ScrollToTop },
-        { key = "End", mods = "CTRL", action = act.ScrollToBottom },
-        { key = "Home", mods = "NONE", action = act.SendString("\x1bOH") },
-        { key = "End", mods = "NONE", action = act.SendString("\x1bOF") },
         { key = "PageUp", mods = "NONE", action = act.ScrollByPage(-1) },
         { key = "PageDown", mods = "NONE", action = act.ScrollByPage(1) },
     },
