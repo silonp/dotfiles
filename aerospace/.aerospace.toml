@@ -1,11 +1,6 @@
 start-at-login = true
 
-# Move mouse cursor to the focused window.
-on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
-on-focus-changed = ['move-mouse window-lazy-center']
-
 [gaps]
-
 inner.horizontal = 8
 inner.vertical = 8
 outer.left = 8
@@ -14,7 +9,6 @@ outer.top = 8
 outer.bottom = 8
 
 [mode.main.binding]
-
 # Focus windows.
 alt-left = "focus left"
 alt-down = "focus down"
