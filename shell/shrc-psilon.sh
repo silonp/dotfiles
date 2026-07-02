@@ -12,6 +12,14 @@ fi
 alias ..="cd .."
 alias ...="cd ../.."
 
+# Home/End in WezTerm and tmux (zsh only binds ^A/^E by default).
+if [ -n "${ZSH_VERSION:-}" ]; then
+    bindkey '\e[1~' beginning-of-line
+    bindkey '\e[4~' end-of-line
+    bindkey '\eOH' beginning-of-line
+    bindkey '\eOF' end-of-line
+fi
+
 alias ls="eza"
 alias ll="eza -lah"
 alias tree="eza --tree"

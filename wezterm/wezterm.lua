@@ -30,5 +30,10 @@ return {
     keys = {
         { key = "PageUp", mods = "NONE", action = act.ScrollByPage(-1) },
         { key = "PageDown", mods = "NONE", action = act.ScrollByPage(1) },
+
+        -- Karabiner maps Home/End → Cmd+arrow. SendKey(Home/End) is a no-op on
+        -- macOS WezTerm, so emit the bytes directly.
+        { key = "LeftArrow", mods = "CMD", action = act.SendString("\x1b[1~") },
+        { key = "RightArrow", mods = "CMD", action = act.SendString("\x1b[4~") },
     },
 }
