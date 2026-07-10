@@ -24,5 +24,6 @@
     "vscode-neovim.statusLineItems": [
         "mode"
     ],
-    "editor.inlayHints.enabled": "off"
+    "editor.inlayHints.enabled": "off",
+    "cursor.composer.textSizeScale": 1.15
 }
