@@ -1,15 +1,15 @@
 [
     {
-        "key": "ctrl+0",
+        "key": "ctrl+1",
         "command": "workbench.files.action.focusFilesExplorer"
     },
     {
-        "key": "ctrl+1",
+        "key": "ctrl+9",
         "command": "workbench.action.focusActiveEditorGroup"
     },
     {
-        "key": "ctrl+9",
-        "command": "workbench.action.focusAuxiliaryBar"
+        "key": "ctrl+0",
+        "command": "aichat.newchataction"
     },
     {
         "key": "escape",
