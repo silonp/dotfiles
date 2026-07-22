@@ -1,6 +1,3 @@
-vim.g.mapleader = " "
-vim.g.maplocalleader = " "
-
 vim.keymap.set("n", "<leader>n", ":nohlsearch<CR>", { desc = "Clear search highlight" })
 
 -- Home/End: beginning/end of line (Linux-style).

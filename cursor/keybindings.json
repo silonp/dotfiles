@@ -1,27 +1,19 @@
 [
     {
-        "key": "space e",
-        "command": "workbench.files.action.focusFilesExplorer",
-        "when": "vim.mode == 'Normal' && editorTextFocus"
+        "key": "ctrl+0",
+        "command": "workbench.files.action.focusFilesExplorer"
     },
     {
-        "key": "space e",
-        "command": "workbench.action.focusActiveEditorGroup",
-        "when": "vim.mode == 'Normal' && sideBarFocus"
+        "key": "ctrl+1",
+        "command": "workbench.action.focusActiveEditorGroup"
     },
     {
-        "key": "space a",
-        "command": "workbench.action.focusAuxiliaryBar",
-        "when": "vim.mode == 'Normal' && editorTextFocus"
-    },
-    {
-        "key": "space a",
-        "command": "workbench.action.focusActiveEditorGroup",
-        "when": "vim.mode == 'Normal' && auxiliaryBarFocus"
+        "key": "ctrl+9",
+        "command": "workbench.action.focusAuxiliaryBar"
     },
     {
         "key": "escape",
         "command": "workbench.action.focusActiveEditorGroup",
-        "when": "sideBarFocus || auxiliaryBarFocus"
+        "when": "explorerViewletFocus || auxiliaryBarFocus"
     }
 ]
