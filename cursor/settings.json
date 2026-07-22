@@ -15,7 +15,7 @@
         "editor.fontFamily"
     ],
     "editor.fontSize": 14,
-    "editor.lineNumbers": "relative",
+    "editor.lineNumbers": "on",
     "editor.hover.enabled": false,
     "workbench.preferredLightColorTheme": "Gruvbox Dark Medium",
     "extensions.experimental.affinity": {

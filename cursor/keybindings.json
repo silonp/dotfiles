@@ -1,0 +1,27 @@
+[
+    {
+        "key": "space e",
+        "command": "workbench.files.action.focusFilesExplorer",
+        "when": "vim.mode == 'Normal' && editorTextFocus"
+    },
+    {
+        "key": "space e",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "vim.mode == 'Normal' && sideBarFocus"
+    },
+    {
+        "key": "space a",
+        "command": "workbench.action.focusAuxiliaryBar",
+        "when": "vim.mode == 'Normal' && editorTextFocus"
+    },
+    {
+        "key": "space a",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "vim.mode == 'Normal' && auxiliaryBarFocus"
+    },
+    {
+        "key": "escape",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "sideBarFocus || auxiliaryBarFocus"
+    }
+]
