@@ -1,7 +1,8 @@
 {
     "window.autoDetectColorScheme": true,
     "remote.SSH.remotePlatform": {
-        "coder-vscode.coder.aks-prod-coder-swedencentral.azr.wayve.ai--petersilonext--p-silon-dev.workspace": "linux"
+        "coder-vscode.coder.aks-prod-coder-swedencentral.azr.wayve.ai--petersilonext--p-silon-dev.workspace": "linux",
+        "coder-cursor.coder.aks-prod-coder-swedencentral.azr.wayve.ai--petersilonext--p-silon-dev.workspace": "linux"
     },
     "remote.SSH.serverInstallPath": {
         "coder-vscode.coder.aks-prod-coder-swedencentral.azr.wayve.ai--petersilonext--p-silon-dev.workspace": "/workspace"
@@ -25,5 +26,7 @@
         "mode"
     ],
     "editor.inlayHints.enabled": "off",
-    "cursor.composer.textSizeScale": 1.15
+    "cursor.composer.textSizeScale": 1.15,
+    "git.autofetch": true,
+    "cursor.composer.queueMessageDefaultBehavior": "steer"
 }
