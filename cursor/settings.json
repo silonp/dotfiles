@@ -28,5 +28,8 @@
     "editor.inlayHints.enabled": "off",
     "cursor.composer.textSizeScale": 1.15,
     "git.autofetch": true,
-    "cursor.composer.queueMessageDefaultBehavior": "steer"
+    "cursor.composer.queueMessageDefaultBehavior": "steer",
+    "git.blame.editorDecoration.enabled": false,
+    "git.blame.statusBarItem.enabled": false,
+    "remote.autoForwardPortsSource": "hybrid"
 }
