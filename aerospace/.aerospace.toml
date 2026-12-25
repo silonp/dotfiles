@@ -103,3 +103,7 @@ run = "layout floating"
 [[on-window-detected]]
 if.app-id = "com.omnissa.horizon.client.mac"
 run = "move-node-to-workspace V"
+
+[[on-window-detected]]
+if.app-id = "com.tigervnc.tigervnc"
+run = "move-node-to-workspace V"
